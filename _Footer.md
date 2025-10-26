@@ -1,1 +1,1 @@
-![alt](<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/12407c8d-5848-4c7e-ab96-3b1cc9d706d5" />)
+![alt](https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7892174_b_v10_ac.jpg)
